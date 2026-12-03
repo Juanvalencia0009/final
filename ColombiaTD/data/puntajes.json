@@ -1,0 +1,32 @@
+[
+  {
+    "id_partida": "44edd8d21439439094dae1ab4f75747a",
+    "nombre": "juanj",
+    "puntaje": 6980,
+    "nivel": 4,
+    "fecha": "2026-12-02T23:55:44-05:00",
+    "globos_destruidos": 478,
+    "oleadas_completadas": 12,
+    "vidas_restantes": 20
+  },
+  {
+    "id_partida": "263a07671ee1489ab4fdc944924bbe3f",
+    "nombre": "juan",
+    "puntaje": 4300,
+    "nivel": 3,
+    "fecha": "2026-12-02T23:52:10-05:00",
+    "globos_destruidos": 230,
+    "oleadas_completadas": 10,
+    "vidas_restantes": 20
+  },
+  {
+    "id_partida": "69a873a0bb9849f4b38537bde26bb1b8",
+    "nombre": "juan",
+    "puntaje": 3400,
+    "nivel": 2,
+    "fecha": "2026-12-02T23:50:01-05:00",
+    "globos_destruidos": 160,
+    "oleadas_completadas": 8,
+    "vidas_restantes": 20
+  }
+]

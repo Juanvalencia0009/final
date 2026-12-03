@@ -1,0 +1,285 @@
+{
+  "id": 3,
+  "nombre": "Bogotá sin salida",
+  "dificultad": "Difícil",
+  "mapa": "assets/mapas/bogota.png",
+  "mascara": "assets/mascaras/bogota_mask.png",
+  "ancho": 960,
+  "alto": 720,
+  "vidas": 20,
+  "monedas": 500,
+  "trayectoria": [
+    [
+      0,
+      232
+    ],
+    [
+      80,
+      232
+    ],
+    [
+      165,
+      232
+    ],
+    [
+      205,
+      245
+    ],
+    [
+      232,
+      275
+    ],
+    [
+      232,
+      340
+    ],
+    [
+      223,
+      379
+    ],
+    [
+      230,
+      427
+    ],
+    [
+      186,
+      438
+    ],
+    [
+      129,
+      455
+    ],
+    [
+      97,
+      509
+    ],
+    [
+      103,
+      575
+    ],
+    [
+      163,
+      605
+    ],
+    [
+      243,
+      610
+    ],
+    [
+      319,
+      613
+    ],
+    [
+      361,
+      590
+    ],
+    [
+      356,
+      524
+    ],
+    [
+      353,
+      459
+    ],
+    [
+      366,
+      403
+    ],
+    [
+      443,
+      399
+    ],
+    [
+      553,
+      394
+    ],
+    [
+      619,
+      381
+    ],
+    [
+      623,
+      264
+    ],
+    [
+      621,
+      231
+    ],
+    [
+      654,
+      215
+    ],
+    [
+      691,
+      207
+    ],
+    [
+      735,
+      207
+    ],
+    [
+      788,
+      211
+    ],
+    [
+      837,
+      220
+    ],
+    [
+      851,
+      256
+    ],
+    [
+      848,
+      299
+    ],
+    [
+      846,
+      340
+    ],
+    [
+      851,
+      385
+    ],
+    [
+      829,
+      415
+    ],
+    [
+      776,
+      412
+    ],
+    [
+      744,
+      430
+    ],
+    [
+      746,
+      462
+    ],
+    [
+      748,
+      501
+    ],
+    [
+      747,
+      535
+    ],
+    [
+      745,
+      571
+    ],
+    [
+      747,
+      593
+    ],
+    [
+      737,
+      618
+    ],
+    [
+      710,
+      630
+    ],
+    [
+      498,
+      635
+    ],
+    [
+      494,
+      665
+    ],
+    [
+      496,
+      719
+    ]
+  ],
+  "oleadas": [
+    {
+      "intervalo": 0.85,
+      "enemigos": {
+        "guerrillero": 8,
+        "eln": 2
+      }
+    },
+    {
+      "intervalo": 0.8,
+      "enemigos": {
+        "guerrillero": 9,
+        "eln": 3,
+        "ana_lucia": 1
+      }
+    },
+    {
+      "intervalo": 0.75,
+      "enemigos": {
+        "guerrillero": 10,
+        "colombia": 2,
+        "ana_lucia": 2
+      }
+    },
+    {
+      "intervalo": 0.7,
+      "enemigos": {
+        "guerrillero": 10,
+        "eln": 4,
+        "ana_lucia": 2
+      }
+    },
+    {
+      "intervalo": 0.65,
+      "enemigos": {
+        "guerrillero": 12,
+        "eln": 3,
+        "ana_lucia": 3,
+        "corrupto_premium": 1
+      }
+    },
+    {
+      "intervalo": 0.6,
+      "enemigos": {
+        "guerrillero": 12,
+        "colombia": 3,
+        "ana_lucia": 3,
+        "corrupto_premium": 1
+      }
+    },
+    {
+      "intervalo": 0.55,
+      "enemigos": {
+        "guerrillero": 14,
+        "eln": 5,
+        "ana_lucia": 4,
+        "corrupto_premium": 2
+      }
+    },
+    {
+      "intervalo": 0.5,
+      "enemigos": {
+        "guerrillero": 14,
+        "colombia": 4,
+        "ana_lucia": 4,
+        "corrupto_premium": 2
+      }
+    },
+    {
+      "intervalo": 0.45,
+      "enemigos": {
+        "guerrillero": 16,
+        "eln": 6,
+        "ana_lucia": 5,
+        "corrupto_premium": 2
+      }
+    },
+    {
+      "intervalo": 0.4,
+      "enemigos": {
+        "guerrillero": 18,
+        "eln": 5,
+        "colombia": 4,
+        "ana_lucia": 5,
+        "corrupto_premium": 3
+      }
+    }
+  ]
+}

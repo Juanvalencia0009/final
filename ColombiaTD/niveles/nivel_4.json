@@ -1,0 +1,369 @@
+{
+  "id": 4,
+  "nombre": "El Capitolio Inflable",
+  "dificultad": "Experta",
+  "mapa": "assets/mapas/capitolio.png",
+  "mascara": "assets/mascaras/capitolio_mask.png",
+  "ancho": 960,
+  "alto": 720,
+  "vidas": 20,
+  "monedas": 500,
+  "trayectoria": [
+    [
+      0,
+      246
+    ],
+    [
+      90,
+      246
+    ],
+    [
+      165,
+      246
+    ],
+    [
+      215,
+      246
+    ],
+    [
+      220,
+      290
+    ],
+    [
+      222,
+      352
+    ],
+    [
+      244,
+      414
+    ],
+    [
+      290,
+      414
+    ],
+    [
+      314,
+      415
+    ],
+    [
+      354,
+      407
+    ],
+    [
+      384,
+      401
+    ],
+    [
+      392,
+      352
+    ],
+    [
+      393,
+      293
+    ],
+    [
+      400,
+      255
+    ],
+    [
+      415,
+      212
+    ],
+    [
+      462,
+      206
+    ],
+    [
+      495,
+      208
+    ],
+    [
+      534,
+      210
+    ],
+    [
+      575,
+      211
+    ],
+    [
+      599,
+      261
+    ],
+    [
+      596,
+      299
+    ],
+    [
+      601,
+      343
+    ],
+    [
+      608,
+      400
+    ],
+    [
+      563,
+      433
+    ],
+    [
+      540,
+      435
+    ],
+    [
+      484,
+      444
+    ],
+    [
+      431,
+      463
+    ],
+    [
+      431,
+      516
+    ],
+    [
+      461,
+      525
+    ],
+    [
+      500,
+      537
+    ],
+    [
+      543,
+      558
+    ],
+    [
+      549,
+      577
+    ],
+    [
+      521,
+      608
+    ],
+    [
+      451,
+      609
+    ],
+    [
+      368,
+      606
+    ],
+    [
+      345,
+      647
+    ],
+    [
+      400,
+      638
+    ],
+    [
+      452,
+      631
+    ],
+    [
+      498,
+      632
+    ],
+    [
+      549,
+      634
+    ],
+    [
+      560,
+      601
+    ],
+    [
+      591,
+      557
+    ],
+    [
+      640,
+      548
+    ],
+    [
+      679,
+      555
+    ],
+    [
+      726,
+      539
+    ],
+    [
+      741,
+      484
+    ],
+    [
+      747,
+      454
+    ],
+    [
+      743,
+      372
+    ],
+    [
+      750,
+      301
+    ],
+    [
+      784,
+      285
+    ],
+    [
+      819,
+      283
+    ],
+    [
+      850,
+      283
+    ],
+    [
+      879,
+      285
+    ],
+    [
+      880,
+      330
+    ],
+    [
+      885,
+      367
+    ],
+    [
+      885,
+      404
+    ],
+    [
+      887,
+      433
+    ],
+    [
+      916,
+      433
+    ],
+    [
+      935,
+      435
+    ],
+    [
+      960,
+      435
+    ]
+  ],
+  "oleadas": [
+    {
+      "intervalo": 0.85,
+      "enemigos": {
+        "guerrillero": 10,
+        "eln": 3
+      }
+    },
+    {
+      "intervalo": 0.8,
+      "enemigos": {
+        "guerrillero": 12,
+        "eln": 3,
+        "colombia": 2
+      }
+    },
+    {
+      "intervalo": 0.75,
+      "enemigos": {
+        "guerrillero": 12,
+        "eln": 4,
+        "colombia": 2,
+        "ana_lucia": 1
+      }
+    },
+    {
+      "intervalo": 0.7,
+      "enemigos": {
+        "guerrillero": 14,
+        "eln": 5,
+        "colombia": 3,
+        "ana_lucia": 2
+      }
+    },
+    {
+      "intervalo": 0.65,
+      "enemigos": {
+        "guerrillero": 15,
+        "eln": 6,
+        "colombia": 3,
+        "ana_lucia": 3,
+        "corrupto_premium": 1
+      }
+    },
+    {
+      "intervalo": 0.6,
+      "enemigos": {
+        "guerrillero": 16,
+        "eln": 6,
+        "colombia": 4,
+        "ana_lucia": 3,
+        "corrupto_premium": 2
+      }
+    },
+    {
+      "intervalo": 0.55,
+      "enemigos": {
+        "guerrillero": 18,
+        "eln": 7,
+        "colombia": 4,
+        "ana_lucia": 4,
+        "corrupto_premium": 2
+      }
+    },
+    {
+      "intervalo": 0.5,
+      "enemigos": {
+        "guerrillero": 18,
+        "eln": 8,
+        "colombia": 5,
+        "ana_lucia": 4,
+        "corrupto_premium": 3
+      }
+    },
+    {
+      "intervalo": 0.45,
+      "enemigos": {
+        "guerrillero": 20,
+        "eln": 8,
+        "colombia": 5,
+        "ana_lucia": 5,
+        "corrupto_premium": 3
+      }
+    },
+    {
+      "intervalo": 0.42,
+      "enemigos": {
+        "guerrillero": 22,
+        "eln": 10,
+        "colombia": 6,
+        "ana_lucia": 5,
+        "corrupto_premium": 4
+      }
+    },
+    {
+      "intervalo": 0.4,
+      "enemigos": {
+        "guerrillero": 24,
+        "eln": 10,
+        "colombia": 7,
+        "ana_lucia": 6,
+        "corrupto_premium": 5
+      }
+    },
+    {
+      "intervalo": 0.38,
+      "enemigos": {
+        "guerrillero": 12,
+        "eln": 8,
+        "colombia": 5,
+        "ana_lucia": 5,
+        "corrupto_premium": 4,
+        "caos_nacional": 1
+      }
+    }
+  ]
+}

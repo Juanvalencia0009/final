@@ -1,0 +1,58 @@
+{
+  "id": 1,
+  "nombre": "El cafetal",
+  "dificultad": "Fácil",
+  "mapa": "assets/mapas/cafetal.png",
+  "mascara": "assets/mascaras/cafetal_mask.png",
+  "ancho": 960,
+  "alto": 720,
+  "vidas": 20,
+  "monedas": 500,
+  "trayectoria": [
+    [0, 245],
+    [26, 247],
+    [104, 268],
+    [140, 373],
+    [223, 386],
+    [288, 358],
+    [314, 265],
+    [338, 241],
+    [454, 233],
+    [484, 264],
+    [493, 320],
+    [455, 387],
+    [450, 505],
+    [504, 543],
+    [606, 549],
+    [676, 533],
+    [722, 483],
+    [733, 409],
+    [706, 277],
+    [718, 235],
+    [770, 209],
+    [932, 209],
+    [960, 209]
+  ],
+  "oleadas": [
+    {
+      "intervalo": 1.0,
+      "enemigos": {"guerrillero": 5}
+    },
+    {
+      "intervalo": 0.9,
+      "enemigos": {"guerrillero": 7}
+    },
+    {
+      "intervalo": 0.85,
+      "enemigos": {"guerrillero": 7, "colombia": 1}
+    },
+    {
+      "intervalo": 0.75,
+      "enemigos": {"guerrillero": 9, "colombia": 2}
+    },
+    {
+      "intervalo": 0.7,
+      "enemigos": {"guerrillero": 10, "colombia": 2}
+    }
+  ]
+}
